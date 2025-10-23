@@ -1,70 +1,78 @@
-# Getting Started with Create React App
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+# 📰 NewsMonk
 
-## Available Scripts
+**NewsMonk** is a dynamic, category-based news aggregation website that delivers daily headlines from across the United States. It fetches real-time news using the [NewAPI.org](https://newapi.org) service and presents it in a clean, user-friendly interface.
 
-In the project directory, you can run:
+---
 
-### `npm start`
+## 🚀 Project Purpose
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+This project was built during my learning phase to deepen my understanding of API integration, frontend/backend architecture, and real-world data handling. While I used **ChatGPT** and a bit of **YouTube guidance** to accelerate development, I fully understand every concept, line of code, and design decision in this project.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+---
 
-### `npm test`
+## 🧠 Features
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+- ✅ Daily news updates from U.S. sources
+- ✅ Category filtering (Politics, Business, Technology, Health, etc.)
+- ✅ Clean and responsive UI
+- ✅ API-powered data fetching via NewAPI.org
+- ✅ Source attribution and external article linking
 
-### `npm run build`
+---
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## 🛠️ Tech Stack
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+- **Frontend**: React.js
+- **Backend**: Node.js / Express (or serverless functions)
+- **API**: [NewAPI.org](https://newapi.org)
+- **Styling**: CSS / Tailwind / Bootstrap (based on your choice)
+- **Deployment**: Vercel / Netlify / GitHub Pages
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+---
 
-### `npm run eject`
+## 🔑 Setup Instructions
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/your-username/newsmonk.git
+   cd newsmonk
+   ```
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+2. Install dependencies:
+   ```bash
+   npm install
+   ```
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+3. Create a `.env` file and add your API key:
+   ```env
+   REACT_APP_NEWS_API_KEY=your_api_key_here
+   ```
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+4. Run the development server:
+   ```bash
+   npm start
+   ```
 
-## Learn More
+---
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+## 📦 API Usage
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+NewsMonk uses the following endpoint from NewAPI.org:
 
-### Code Splitting
+```
+https://newapi.org/v2/top-headlines?country=us&category=technology&apiKey=YOUR_API_KEY
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+You can dynamically change the `category` parameter to fetch news across different domains.
 
-### Analyzing the Bundle Size
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+## 🙋‍♂️ Author Note
 
-### Making a Progressive Web App
+I created NewsMonk as a hands-on learning project to explore real-world web development. With help from **ChatGPT** and a few **YouTube tutorials**, I was able to build this from scratch and understand every aspect of it—from API calls to UI rendering. This project reflects my growth and passion for building meaningful tools.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+---
 
-### Advanced Configuration
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
 
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
